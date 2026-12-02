@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>รายการสั่งซื้อ — Body Scent Admin</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ส่วนเสริมเฉพาะหน้า admin */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+    #ordersTable {
+      width: 100%;
+      min-width: 52rem;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    #ordersTable th,
+    #ordersTable td {
+      padding: var(--space-2) var(--space-3);
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    #ordersTable thead th {
+      background: var(--cream);
+      font-family: var(--font-sans);
+      font-weight: 400;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+    #ordersTable tbody tr:last-child td { border-bottom: 0; }
+    #ordersTable tbody tr:hover td { background: var(--cream); }
+    #ordersTable td:nth-child(1) { white-space: nowrap; color: var(--ink-soft); }
+    #ordersTable td:nth-child(5) { white-space: nowrap; color: var(--gold-deep); }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">BODY SCENT</a>
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero text-center">
+      <div class="container">
+        <h1>รายการสั่งซื้อ</h1>
+        <span class="heading-rule"></span>
+        <p>รายการล่าสุดแสดงก่อน</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="table-wrap">
+          <table id="ordersTable">
+            <thead>
+              <tr>
+                <th>วันเวลา</th>
+                <th>ชื่อลูกค้า</th>
+                <th>เบอร์โทร / Line</th>
+                <th>รายการสินค้า</th>
+                <th>จำนวนเงินรวม</th>
+                <th>หมายเหตุ</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="logo">BODY SCENT</span>
+      <span>Admin</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
