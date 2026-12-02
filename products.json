@@ -6,7 +6,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/fresh.jpg",
+    "image": "images/fresh.jfif",
     "description": "กลิ่นสะอาดสดชื่นแบบสวนหลังฝนตก พกง่ายในกระเป๋า ฉีดเติมได้ทั้งวัน"
   },
   {
@@ -16,7 +16,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/fresh.jpg",
+    "image": "images/fresh.jfif",
     "description": "กลิ่นสะอาดสดชื่นแบบสวนหลังฝนตก ขนาดคุ้มค่าสำหรับใช้ประจำที่บ้าน"
   },
   {
@@ -26,7 +26,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/sweet.jpg",
+    "image": "images/sweet.jfif",
     "description": "กลิ่นหวานนุ่มละมุน ติดผิวอย่างอ่อนโยน พกง่ายในกระเป๋า"
   },
   {
@@ -36,7 +36,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/sweet.jpg",
+    "image": "images/sweet.jfif",
     "description": "กลิ่นหวานนุ่มละมุน ติดผิวอย่างอ่อนโยน ขนาดคุ้มค่าสำหรับใช้ประจำ"
   },
   {
@@ -46,7 +46,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/confident.jpg",
+    "image": "images/confident.jfif",
     "description": "กลิ่นหนักแน่นสุขุม เสริมความมั่นใจก่อนเข้าห้องประชุม พกง่ายในกระเป๋า"
   },
   {
@@ -56,7 +56,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/confident.jpg",
+    "image": "images/confident.jfif",
     "description": "กลิ่นหนักแน่นสุขุม เสริมความมั่นใจในทุกวัน ขนาดคุ้มค่าสำหรับใช้ประจำ"
   },
   {
@@ -66,7 +66,7 @@
     "type": "spray",
     "size": "30ml",
     "price": 89,
-    "image": "images/romance.jpg",
+    "image": "images/romance.jfif",
     "description": "กลิ่นดอกไม้อบอุ่นชวนหลงใหล เหมาะกับค่ำคืนพิเศษ พกง่ายในกระเป๋า"
   },
   {
@@ -76,7 +76,7 @@
     "type": "spray",
     "size": "100ml",
     "price": 199,
-    "image": "images/romance.jpg",
+    "image": "images/romance.jfif",
     "description": "กลิ่นดอกไม้อบอุ่นชวนหลงใหล ขนาดคุ้มค่าสำหรับใช้ประจำ"
   },
   {
@@ -86,7 +86,7 @@
     "type": "rollon",
     "size": null,
     "price": 149,
-    "image": "images/fresh.jpg",
+    "image": "images/fresh.jfif",
     "description": "โรลออนกลิ่นสดชื่นสะอาด ทาตรงจุดชีพจรได้แม่นยำ ไม่เลอะเทอะ"
   },
   {
@@ -96,7 +96,7 @@
     "type": "rollon",
     "size": null,
     "price": 149,
-    "image": "images/sweet.jpg",
+    "image": "images/sweet.jfif",
     "description": "โรลออนกลิ่นหวานนุ่มละมุน ทาตรงจุดชีพจรได้แม่นยำ ไม่เลอะเทอะ"
   }
 ]
